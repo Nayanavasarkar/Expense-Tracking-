@@ -1,0 +1,188 @@
+/* Reset default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Basic page styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+
+/* Main container box */
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Page heading */
+h1 {
+  text-align: center;
+  color: #333333;
+  margin-bottom: 20px;
+}
+
+/* Form section box */
+.form-section {
+  background-color: #eeeeee;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+/* Form section heading */
+.form-section h2 {
+  color: #333333;
+  margin-bottom: 15px;
+}
+
+/* Group each form field */
+.form-group {
+  margin-bottom: 12px;
+}
+
+/* Form labels */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #444444;
+}
+
+/* Text input and dropdown */
+input, select {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+}
+
+/* Input focus style */
+input:focus, select:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Submit button */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Summary section to show total income, expense, etc. */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.summary-item {
+  background-color: #007bff;
+  color: white;
+  padding: 15px;
+  border-radius: 6px;
+  text-align: center;
+  width: 48%;
+}
+
+.summary-item h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.summary-item div {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* List of expenses */
+.expense-list {
+  background-color: #eeeeee;
+  padding: 15px;
+  border-radius: 6px;
+}
+
+.expense-list h2 {
+  color: #333333;
+  margin-bottom: 15px;
+}
+
+/* Each expense item row */
+.expense-item {
+  background-color: white;
+  border-left: 4px solid #007bff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.expense-details {
+  flex: 1;
+}
+
+.expense-details > div:first-child {
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 5px;
+}
+
+.expense-amount {
+  color: #e74c3c;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.expense-category {
+  color: #555555;
+  font-size: 14px;
+}
+
+.expense-date {
+  color: #999999;
+  font-size: 12px;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  font-size: 12px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+/* Message if no expenses are added */
+.no-expenses {
+  text-align: center;
+  color: #666666;
+  font-style: italic;
+  padding: 15px;
+}
